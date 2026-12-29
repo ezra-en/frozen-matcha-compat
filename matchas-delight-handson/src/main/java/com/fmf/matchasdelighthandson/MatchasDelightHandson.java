@@ -1,4 +1,4 @@
-package com.frozenmatcha.farmersdelightcompat;
+package com.fmf.matchasdelighthandson;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
@@ -9,9 +9,9 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 
 /** Registers the embedded data pack (pack/ in this repo) as an always-enabled built-in pack. */
-public class FarmersDelightCompat implements ModInitializer {
-    public static final String MOD_ID = "frozen-matcha-farmers-delight-compat";
-    public static final String PACK_ID = "farmers_delight_compat";
+public class MatchasDelightHandson implements ModInitializer {
+    public static final String MOD_ID = "fmf-matchas-delight-handson";
+    public static final String PACK_ID = "matchas_delight_handson";
 
     @Override
     public void onInitialize() {
@@ -19,7 +19,7 @@ public class FarmersDelightCompat implements ModInitializer {
         ResourceLoader.registerBuiltinPack(
             Identifier.fromNamespaceAndPath(MOD_ID, PACK_ID),
             container,
-            Component.literal("Frozen Matcha x Farmer's Delight compat"),
+            Component.literal("FMF: Matcha's Delight + Hands-On Delight"),
             PackActivationType.ALWAYS_ENABLED
         );
     }

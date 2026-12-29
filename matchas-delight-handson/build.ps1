@@ -1,6 +1,6 @@
 #requires -Version 7.0
 <#
-  Builds the Frozen Matcha x Farmer's Delight compat mod (plain javac, no Gradle/Loom).
+  Builds the FMF Matcha's Delight + Hands-On Delight compat mod (plain javac, no Gradle/Loom).
   MC 26.3 ships deobfuscated names, so no remapping is needed.
 #>
 param(
@@ -66,12 +66,12 @@ $sources = @(Get-ChildItem (Join-Path $root "src\main\java") -Recurse -Filter *.
 if ($LASTEXITCODE -ne 0) { throw "javac failed" }
 
 Copy-Item (Join-Path $root "src\main\resources\*") $out -Recurse -Force
-$packDest = Join-Path $out "resourcepacks\farmers_delight_compat"
+$packDest = Join-Path $out "resourcepacks\matchas_delight_handson"
 New-Item -ItemType Directory -Force $packDest | Out-Null
 Copy-Item (Join-Path $root "pack\pack.mcmeta") $packDest -Force
 Copy-Item (Join-Path $root "pack\data") $packDest -Recurse -Force
 
-$target = Join-Path $dist "frozen-matcha-farmers-delight-compat-$version.jar"
+$target = Join-Path $dist "FMF-MatchaDelights+HandsonDelights-$version.jar"
 & $jarTool --create --file $target -C $out .
 if ($LASTEXITCODE -ne 0) { throw "jar failed" }
 Write-Host "Built $target ($([math]::Round((Get-Item $target).Length / 1kb, 1)) KiB)"
