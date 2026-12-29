@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "frozen-matcha-companion-compat",
+  "version": "0.1.0",
+  "name": "Frozen Matcha x Companion Compat",
+  "description": "Client-side shim so Matcha Flavoured Companion 1.5.6 accepts Frozen Matcha 1.12.10 worlds via its detection rules.",
+  "authors": [
+    "Frozen Matcha contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "client",
+  "mixins": [
+    "frozen-matcha-companion-compat.client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "matcha_flavoured_companion": "*"
+  }
+}
