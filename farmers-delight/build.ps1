@@ -68,7 +68,9 @@ if ($LASTEXITCODE -ne 0) { throw "javac failed" }
 
 Copy-Item (Join-Path $root "src\main\resources\*") $out -Recurse -Force
 $packDest = Join-Path $out "resourcepacks\farmers_delight_compat"
-Copy-Item (Join-Path $root "pack\*") $packDest -Recurse -Force
+New-Item -ItemType Directory -Force $packDest | Out-Null
+Copy-Item (Join-Path $root "pack\pack.mcmeta") $packDest -Force
+Copy-Item (Join-Path $root "pack\data") $packDest -Recurse -Force
 
 $target = Join-Path $dist "frozen-matcha-farmers-delight-compat-$version.jar"
 & $jarTool --create --file $target -C $out .
