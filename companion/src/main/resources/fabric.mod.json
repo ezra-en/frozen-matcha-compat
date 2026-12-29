@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "fmf-matcha-flavoured-companion-compat",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "name": "FMF: Matcha Flavoured Companion Compat",
-  "description": "Frozen Matcha (FMF) compatibility for Matcha Flavoured Companion 1.5.6: lets Companion detect Frozen Matcha 1.12.10 worlds, and overlays 1.12.10 assets missing from Companion's 26.3 profile.",
+  "description": "Frozen Matcha (FMF) compatibility for Matcha Flavoured Companion 1.5.6: lets Companion detect Frozen Matcha 1.12.10 worlds, overlays 1.12.10 assets missing from Companion's 26.3 profile, and hides Companion's managed built-in visual layers from the resource pack selection screen.",
   "authors": [
     "Frozen Matcha (FMF) contributors"
   ],
