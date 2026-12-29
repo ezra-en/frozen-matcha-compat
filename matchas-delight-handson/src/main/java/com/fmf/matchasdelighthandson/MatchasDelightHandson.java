@@ -10,7 +10,7 @@ import net.minecraft.resources.Identifier;
 
 /** Registers the embedded data pack (pack/ in this repo) as an always-enabled built-in pack. */
 public class MatchasDelightHandson implements ModInitializer {
-    public static final String MOD_ID = "fmf-matchas-delight-handson";
+    public static final String MOD_ID = "fmf-matchas-delight-handson-compat";
     public static final String PACK_ID = "matchas_delight_handson";
 
     @Override
