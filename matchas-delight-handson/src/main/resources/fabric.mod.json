@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "fmf-matchas-delight-handson",
-  "version": "0.2.0",
-  "name": "FMF: Matcha's Delight + Hands-On Delight",
-  "description": "Frozen Matcha (FMF) compatibility for Matcha's Delight and Hands-On Delight: adds Matcha dough (minecraft:shulker_spawn_egg) to #c:dough and #c:foods/dough so Hands-On Delight's cut_in_strips recognises it.",
+  "id": "fmf-matchas-delight-handson-compat",
+  "version": "0.3.0",
+  "name": "FMF: Matcha's Delight + Hands-On Delight Compat",
+  "description": "Frozen Matcha (FMF) compatibility for Matcha's Delight and Hands-On Delight: adds Matcha dough to #c:dough/#c:foods/dough so Hands-On Delight's cut_in_strips recognises it, and fixes the Hands-On Delight cooking-pot preview rendering component-modelled Matcha items (e.g. latke) as their vanilla base item.",
   "authors": [
     "Frozen Matcha (FMF) contributors"
   ],
@@ -14,10 +14,16 @@
       "com.fmf.matchasdelighthandson.MatchasDelightHandson"
     ]
   },
+  "mixins": [
+    "fmf-matchas-delight-handson-compat.client.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
     "java": ">=25",
-    "fabric-api": "*"
+    "fabric-api": "*",
+    "matchas-delight": ">=1.8.5 <2.0.0",
+    "handson_delight": ">=1.10.0 <1.11.0",
+    "diegesis": ">=1.0.0-beta.36 <1.1.0"
   }
 }

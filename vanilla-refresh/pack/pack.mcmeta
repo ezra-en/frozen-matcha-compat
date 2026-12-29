@@ -1,0 +1,37 @@
+{
+  "pack": {
+    "min_format": [
+      121,
+      0
+    ],
+    "max_format": [
+      121,
+      0
+    ],
+    "description": "Frozen Matcha (FMF) x Vanilla Refresh 1.4.33 compat overlay for MC 26.3: strips recipe_crafted references to the vanilla recipes that Matcha's pack filter removes, and hides craft advancements that would otherwise be left empty."
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "vanilla_refresh",
+        "path": "advancement/craft/specific/conduit\\.json"
+      },
+      {
+        "namespace": "vanilla_refresh",
+        "path": "advancement/craft/specific/disc_5\\.json"
+      },
+      {
+        "namespace": "vanilla_refresh",
+        "path": "advancement/craft/specific/enchanting_table\\.json"
+      },
+      {
+        "namespace": "vanilla_refresh",
+        "path": "advancement/craft/specific/ender_eye\\.json"
+      },
+      {
+        "namespace": "vanilla_refresh",
+        "path": "advancement/craft/specific/mace\\.json"
+      }
+    ]
+  }
+}

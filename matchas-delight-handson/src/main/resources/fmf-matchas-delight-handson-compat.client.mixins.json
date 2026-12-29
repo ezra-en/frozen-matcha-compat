@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.fmf.matchasdelighthandson.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "PotBehaviorPreviewMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

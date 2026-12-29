@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "diamond": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "diamond"
+      }
+    },
+    "diamond_block": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "diamond_block"
+      }
+    },
+    "end_crystal": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "end_crystal"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "diamond",
+      "diamond_block",
+      "end_crystal"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}

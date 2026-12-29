@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "grindstone": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "grindstone"
+      }
+    },
+    "loom": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "loom"
+      }
+    },
+    "lodestone": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "lodestone"
+      }
+    },
+    "stonecutter": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "stonecutter"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "grindstone",
+      "loom",
+      "lodestone",
+      "stonecutter"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}

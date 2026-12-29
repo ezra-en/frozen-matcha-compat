@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "id": "frozen-matcha-companion-compat",
-  "version": "0.1.0",
-  "name": "Frozen Matcha x Companion Compat",
-  "description": "Client-side shim so Matcha Flavoured Companion 1.5.6 accepts Frozen Matcha 1.12.10 worlds via its detection rules.",
+  "id": "fmf-matcha-flavoured-companion-compat",
+  "version": "0.2.0",
+  "name": "FMF: Matcha Flavoured Companion Compat",
+  "description": "Frozen Matcha (FMF) compatibility for Matcha Flavoured Companion 1.5.6: lets Companion detect Frozen Matcha 1.12.10 worlds, and overlays 1.12.10 assets missing from Companion's 26.3 profile.",
   "authors": [
-    "Frozen Matcha contributors"
+    "Frozen Matcha (FMF) contributors"
   ],
   "license": "CC-BY-NC-SA-4.0",
   "environment": "client",
   "mixins": [
-    "frozen-matcha-companion-compat.client.mixins.json"
+    "fmf-matcha-flavoured-companion-compat.client.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
     "java": ">=25",
-    "matcha_flavoured_companion": "*"
+    "matcha_flavoured_companion": ">=1.5.6 <1.6.0"
   }
 }

@@ -9,6 +9,9 @@ param(
     [string]$McVersion = "26.3-0.19.5",
     [string]$Loader    = "0.19.5",
     [string]$Mixin     = "0.17.4+mixin.0.8.7",
+    [string]$HandsonJar = "C:\Users\User\AppData\Local\Temp\opencode\audits\handson\files\handson\handson_delight-fabric-26.3-1.10.0.jar",
+    [string]$DiegesisJar = "C:\Users\User\AppData\Local\Temp\opencode\hod-latke\diegesis\files\diegesis-fabric-26.3-1.0.0-beta.36.jar",
+    [string]$FarmersDelightJar = "C:\Users\User\AppData\Local\Temp\opencode\audits\handson\files\fd-refab\FarmersDelight-26.3-3.6.32+refabricated.jar",
     [switch]$Deploy
 )
 $ErrorActionPreference = "Stop"
@@ -46,6 +49,11 @@ $libs = Join-Path $MetaRoot "libraries"
 $cp = [System.Collections.Generic.List[string]]::new()
 $cp.Add((Join-Path $MetaRoot "versions\$McVersion\$McVersion.jar"))
 $cp.Add((Join-Path $libs "net\fabricmc\fabric-loader\$Loader\fabric-loader-$Loader.jar"))
+$cp.Add((Join-Path $libs "net\fabricmc\sponge-mixin\$Mixin\sponge-mixin-$Mixin.jar"))
+foreach ($extra in @($HandsonJar, $DiegesisJar, $FarmersDelightJar)) {
+    if (-not (Test-Path $extra)) { throw "Missing compile-only jar: $extra" }
+    $cp.Add($extra)
+}
 $meta = Get-Content (Join-Path $MetaRoot "versions\$McVersion\$McVersion.json") -Raw | ConvertFrom-Json
 foreach ($lib in $meta.libraries) {
     $rel = $lib.downloads.artifact.path
@@ -71,7 +79,8 @@ New-Item -ItemType Directory -Force $packDest | Out-Null
 Copy-Item (Join-Path $root "pack\pack.mcmeta") $packDest -Force
 Copy-Item (Join-Path $root "pack\data") $packDest -Recurse -Force
 
-$target = Join-Path $dist "FMF-MatchaDelights+HandsonDelights-$version.jar"
+$mc = [regex]::Match($props, '(?m)^minecraft_version\s*=\s*(.+)$').Groups[1].Value.Trim()
+$target = Join-Path $dist "fmf-$mc-compat-MatchaDelights+HandsonDelights-$version+mod.jar"
 & $jarTool --create --file $target -C $out .
 if ($LASTEXITCODE -ne 0) { throw "jar failed" }
 Write-Host "Built $target ($([math]::Round((Get-Item $target).Length / 1kb, 1)) KiB)"

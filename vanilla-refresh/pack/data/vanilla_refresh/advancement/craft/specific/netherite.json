@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "netherite_block": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "netherite_block"
+      }
+    },
+    "netherite_ingot_from_netherite_block": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "netherite_ingot_from_netherite_block"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "netherite_block",
+      "netherite_ingot_from_netherite_block"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}

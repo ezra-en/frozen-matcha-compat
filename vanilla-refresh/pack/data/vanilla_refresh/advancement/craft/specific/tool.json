@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "wolf_armor": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "wolf_armor"
+      }
+    },
+    "fishing_rod": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "fishing_rod"
+      }
+    },
+    "crossbow": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "crossbow"
+      }
+    },
+    "bow": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "bow"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "wolf_armor",
+      "bow",
+      "crossbow",
+      "fishing_rod"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}

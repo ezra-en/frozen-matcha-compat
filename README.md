@@ -1,32 +1,27 @@
-# Frozen Matcha — compat mods
+# Frozen Matcha (FMF) — compat mods
 
-Small, separate compatibility shims for **Frozen Matcha** (the unofficial compatibility + bug-fix continuation of Matcha Flavoured for Minecraft 26.3 / 1.12.10).
+Small, separate compatibility mods (jars only, no datapacks) for **Frozen Matcha (FMF)** — the unofficial compatibility + bug-fix continuation of Matcha Flavoured for Minecraft 26.3 / 1.12.10.
 
-Each subfolder is an independent Fabric mod with its own jar and release tags. Nothing here is part of the Frozen Matcha datapack/mod itself; install a shim only alongside the third-party addon it targets.
+Each folder is an independent Fabric mod with its own id, version and release tags. Compat jar naming: `fmf-<mc>-compat-<Targets>-<rev>+mod.jar` (our name is shortened to `fmf`; target names are not abbreviated).
 
 | Folder | Mod id | Targets | What it does |
 |---|---|---|---|
-| `companion/` | `frozen-matcha-companion-compat` | Matcha Flavoured Companion 1.5.6 (client-side) | Mixes into Companion's `MatchaDetectionRules.select` so a world with Frozen Matcha content selects Companion's `current` (26.3) profile even though stock Companion only accepts Matcha 1.12.7-beta / 36 legacy enchantments |
-| `vanilla-refresh/` | *(planned)* | Vanilla Refresh 1.4.33 | Compat overlay so VR's craft advancements stop referencing the 361 vanilla recipes Matcha filters out |
-| `matchas-delight-handson/` | `fmf-matchas-delight-handson` | Matcha's Delight 1.8.5 + Hands-On Delight 1.10.0 + Farmer's Delight Refabricated 3.6.32 | Tiny Fabric mod registering an embedded data pack that adds Matcha dough (`minecraft:shulker_spawn_egg`) to `#c:dough` / `#c:foods/dough` so Hands-On Delight's `cut_in_strips` recognises Matcha dough. Jar: `FMF-MatchaDelights+HandsonDelights-<version>.jar`. No datapack builds. |
+| `companion/` | `fmf-matcha-flavoured-companion-compat` | Matcha Flavoured Companion 1.5.6 (client-only) | 1) Mixes into Companion's `MatchaDetectionRules.select` so Frozen Matcha 1.12.10 worlds select Companion's `current` 26.3 profile. 2) Overlays 1.12.10 assets missing from Companion's 1.12.7-era profile (new shelf-mushroom foods, lang keys, sounds, etc.). Jar: `fmf-26.3-compat-MatchaFlavouredCompanion-0.2.0+mod.jar`. |
+| `matchas-delight-handson/` | `fmf-matchas-delight-handson-compat` | Matcha's Delight 1.8.5 + Hands-On Delight 1.10.0 (+ Diegesis 1.0.0-beta.36, Farmer's Delight Refabricated 3.6.32) | Data: adds Matcha dough (`minecraft:shulker_spawn_egg`) to `#c:dough`/`#c:foods/dough` so HoD's `cut_in_strips` recognises it. Client mixin: fixes HoD's cooking-pot preview rendering component-modelled Matcha results (e.g. latke) as the vanilla base item (poisonous potato). Jar: `fmf-26.3-compat-MatchaDelights+HandsonDelights-0.3.0+mod.jar`. |
+| `vanilla-refresh/` | `fmf-vanilla-refresh-compat` | Vanilla Refresh 1.4.33 | Overrides VR's 26.3 craft advancements to strip the 361 recipe references that Matcha's pack filter blocks (which caused `Unbound values in registry minecraft:recipe`), and filters out the 5 advancements left with no criteria. Runtime-tested on a 26.3 dedicated server. Jar: `fmf-26.3-compat-VanillaRefresh-0.1.0+mod.jar`. |
+
+## Dependencies
+
+- **Companion compat** (client): `matcha_flavoured_companion >=1.5.6 <1.6.0` (+ Companion's own deps).
+- **Matcha's Delight + Hands-On Delight compat**: `matchas-delight >=1.8.5 <2.0.0`, `handson_delight >=1.10.0 <1.11.0`, `diegesis >=1.0.0-beta.36 <1.1.0`, `fabric-api`.
+- **Vanilla Refresh compat**: `mr_vanilla_refresh >=1.4.33`, `fabric-api`.
 
 ## Building
 
-Requires the same local setup as `studious-keybinds-companion`: Windows + PowerShell 7, Modrinth App's metadata/libraries for MC 26.3 + Fabric 0.19.5, and a JDK 25.
-
-```powershell
-cd companion
-./build.ps1
-# optionally deploy into the Modrinth profile:
-./build.ps1 -Deploy
-```
-
-Output: `companion/build/libs/frozen-matcha-companion-compat-<version>.jar`.
+Windows + PowerShell 7, Modrinth App metadata/libraries for MC 26.3 + Fabric 0.19.5, JDK 25. Each module has its own `build.ps1`; output goes to `<module>/build/libs/`.
 
 ## Releases
 
-Tag format: `<module>-v<version>` (e.g. `companion-v0.1.0`). Each release attaches that module's jar. No shim jar bundles or modifies the original addon; Mixin patches its classes at load time.
+Tag format: `<folder>-v<rev>` (e.g. `companion-v0.2.0`, `matchas-delight-handson-v0.3.0`, `vanilla-refresh-v0.1.0`). Each release attaches that module's `fmf-26.3-compat-…+mod.jar`. No datapack downloads.
 
-## Disclosures / license
-
-Unofficial; not affiliated with or endorsed by the original Matcha Flavoured author or the addon authors. AI-assisted code (see the main Frozen Matcha repo). Licensed CC-BY-NC-SA-4.0.
+Unofficial; not affiliated with or endorsed by the original Matcha Flavoured author or the addon authors. AI-assisted code. CC-BY-NC-SA-4.0.

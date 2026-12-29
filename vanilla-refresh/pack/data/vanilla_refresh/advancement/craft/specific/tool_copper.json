@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "copper_chest": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "copper_chest"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "copper_chest"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}

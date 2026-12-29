@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fmf-vanilla-refresh-compat",
+  "version": "0.1.0",
+  "name": "FMF: Vanilla Refresh Compat",
+  "description": "Frozen Matcha (FMF) compatibility for Vanilla Refresh 1.4.33 on Minecraft 26.3. Vanilla Refresh's craft advancements reference 361 vanilla recipes that Matcha's pack filter removes, which makes the game fail to boot (unbound values in registry minecraft:recipe). This mod adds an always-enabled built-in data pack that strips those references from Vanilla Refresh's 26.3 craft advancements and hides the few advancements that would be left empty.",
+  "authors": [
+    "Frozen Matcha (FMF) contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fmf.vanillarefresh.VanillaRefreshCompat"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "mr_vanilla_refresh": ">=1.4.33"
+  }
+}

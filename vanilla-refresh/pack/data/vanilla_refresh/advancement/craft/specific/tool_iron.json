@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "shield": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "shield"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shield"
+    ]
+  ],
+  "parent": "vanilla_refresh:craft/any"
+}
