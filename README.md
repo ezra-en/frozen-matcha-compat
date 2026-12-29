@@ -10,6 +10,15 @@ Each folder is an independent Fabric mod with its own id, version and release ta
 | `matchas-delight-handson/` | `fmf-matchas-delight-handson-compat` | Matcha's Delight 1.8.5 + Hands-On Delight 1.10.0 (+ Diegesis 1.0.0-beta.36, Farmer's Delight Refabricated 3.6.32) | Data: adds Matcha dough (`minecraft:shulker_spawn_egg`) to `#c:dough`/`#c:foods/dough` so HoD's `cut_in_strips` recognises it. Client mixin: fixes HoD's cooking-pot preview rendering component-modelled Matcha results (e.g. latke) as the vanilla base item (poisonous potato). Jar: `fmf-26.3-compat-MatchaDelights+HandsonDelights-0.3.2+mod.jar`. |
 | `vanilla-refresh/` | `fmf-vanilla-refresh-compat` | Vanilla Refresh 1.4.33 | Overrides VR's 26.3 craft advancements to strip the 361 recipe references that Matcha's pack filter blocks (which caused `Unbound values in registry minecraft:recipe`), and filters out the 5 advancements left with no criteria. Runtime-tested on a 26.3 dedicated server. Jar: `fmf-26.3-compat-VanillaRefresh-0.1.0+mod.jar`. |
 
+## Modrinth
+
+- FMF: Matcha Flavoured Companion Compat — <https://modrinth.com/mod/fmf-companion-compat>
+- FMF: Matcha's Delight + Hands-On Delight Compat — <https://modrinth.com/mod/fmf-matchas-delight-handson-compat>
+- FMF: Vanilla Refresh Compat — <https://modrinth.com/mod/fmf-vanilla-refresh-compat>
+- Frozen Matcha (main mod) — <https://modrinth.com/mod/frozen-matcha>
+
+All three compat projects are currently submitted for Modrinth review (requested public).
+
 ## Dependencies
 
 - **Companion compat** (client): `matcha_flavoured_companion >=1.5.6 <1.6.0` (+ Companion's own deps).

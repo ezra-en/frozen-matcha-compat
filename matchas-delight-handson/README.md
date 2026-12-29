@@ -1,5 +1,7 @@
 # FMF: Matcha's Delight + Hands-On Delight Compat
 
+[Modrinth](https://modrinth.com/mod/fmf-matchas-delight-handson-compat) · [Source & issues](https://github.com/ezra-en/frozen-matcha-compat) · [Frozen Matcha](https://modrinth.com/mod/frozen-matcha)
+
 Frozen Matcha (FMF) compatibility mod for **Matcha's Delight 1.8.5** and **Hands-On Delight 1.10.0+26.3** (with Diegesis 1.0.0-beta.36+26.3 and Farmer's Delight Refabricated 3.6.32) on Minecraft 26.3 Fabric.
 
 ## What it does

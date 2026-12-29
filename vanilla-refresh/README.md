@@ -1,5 +1,7 @@
 # FMF: Vanilla Refresh Compat
 
+[Modrinth](https://modrinth.com/mod/fmf-vanilla-refresh-compat) · [Source & issues](https://github.com/ezra-en/frozen-matcha-compat) · [Frozen Matcha](https://modrinth.com/mod/frozen-matcha)
+
 Compatibility mod for **Frozen Matcha (FMF)** + **Vanilla Refresh 1.4.33** on Minecraft 26.3 (Fabric).
 
 ## Why

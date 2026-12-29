@@ -1,5 +1,7 @@
 # FMF: Matcha Flavoured Companion Compat
 
+[Modrinth](https://modrinth.com/mod/fmf-companion-compat) · [Source & issues](https://github.com/ezra-en/frozen-matcha-compat) · [Frozen Matcha](https://modrinth.com/mod/frozen-matcha)
+
 Client-only Fabric mod for **Frozen Matcha (FMF)** + **Matcha Flavoured Companion 1.5.6** on Minecraft 26.3.
 
 - Mixin into Companion's `MatchaDetectionRules.select` so worlds with Frozen Matcha 1.12.10 content select Companion's `current` 26.3 profile (stock Companion only accepts Matcha 1.12.7-beta / its 36-enchantment signature).
