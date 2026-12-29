@@ -1,7 +1,6 @@
 #requires -Version 7.0
 <#
-  Builds the Frozen Matcha x Farmer's Delight compat mod (plain javac, no Gradle/Loom)
-  and the equivalent standalone datapack zip.
+  Builds the Frozen Matcha x Farmer's Delight compat mod (plain javac, no Gradle/Loom).
   MC 26.3 ships deobfuscated names, so no remapping is needed.
 #>
 param(
@@ -76,11 +75,6 @@ $target = Join-Path $dist "frozen-matcha-farmers-delight-compat-$version.jar"
 & $jarTool --create --file $target -C $out .
 if ($LASTEXITCODE -ne 0) { throw "jar failed" }
 Write-Host "Built $target ($([math]::Round((Get-Item $target).Length / 1kb, 1)) KiB)"
-
-# standalone datapack zip too
-$zipTarget = Join-Path $dist "frozen-matcha-farmers-delight-compat-$version-datapack.zip"
-Compress-Archive -Path (Join-Path $root "pack\*") -DestinationPath $zipTarget -Force
-Write-Host "Built $zipTarget"
 
 if ($Deploy) {
     $mods = Join-Path $env:APPDATA "ModrinthApp\profiles\$Profile\mods"

@@ -10,11 +10,9 @@ Handson's tag entries are `required: false` common tags, so adding Matcha dough'
 
 ## Install
 
-**As a mod (recommended):** drop `frozen-matcha-farmers-delight-compat-<version>.jar` into `mods/` on server + client. It is a tiny Fabric mod (no mixins) that registers its embedded data pack as an always-enabled built-in pack — same mechanism Matcha's Delight / Natural Matcha use. Requires Fabric API.
+Drop `frozen-matcha-farmers-delight-compat-<version>.jar` into `mods/` (client + server). It is a tiny Fabric mod (no mixins) that registers its embedded data pack as an always-enabled built-in pack — same mechanism Matcha's Delight / Natural Matcha use. Requires Fabric API.
 
-**As a datapack:** the release also has `...-datapack.zip`; unzip into `world/datapacks/frozen-matcha-farmers-delight-compat/` (enabled above Matcha's Delight).
-
-Requires Matcha's Delight 1.8.5, Farmer's Delight Refabricated 3.6.32 and Hands-On Delight 1.10.0+26.3.
+Requires Matcha's Delight 1.8.5, Farmer's Delight Refabricated 3.6.32 and Hands-On Delight 1.10.0+26.3. No datapack download: Matcha is mod-only now.
 
 ## Note
 
