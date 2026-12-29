@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "min_format": [
+      121
+    ],
+    "max_format": [
+      121
+    ],
+    "description": "Frozen Matcha x Farmer's Delight / Matcha's Delight / Hands-On Delight micro-compat: Matcha dough counts as dough for Hands-On Delight (cut_in_strips)."
+  }
+}
