@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fmf-matchas-delight-handson-compat",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "name": "FMF: Matcha's Delight + Hands-On Delight Compat",
   "description": "Frozen Matcha (FMF) compatibility for Matcha's Delight and Hands-On Delight: adds Matcha dough to #c:dough/#c:foods/dough so Hands-On Delight's cut_in_strips recognises it, and fixes the Hands-On Delight cooking-pot preview rendering component-modelled Matcha items (e.g. latke) as their vanilla base item.",
   "authors": [

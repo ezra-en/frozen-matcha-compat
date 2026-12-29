@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "package": "com.frozenmatcha.companioncompat.packedpacks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "PackedPacksPackListStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

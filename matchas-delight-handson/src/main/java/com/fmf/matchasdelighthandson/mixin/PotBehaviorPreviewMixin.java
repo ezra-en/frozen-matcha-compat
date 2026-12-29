@@ -1,5 +1,6 @@
 package com.fmf.matchasdelighthandson.mixin;
 
+import com.fmf.matchasdelighthandson.client.PreviewStackPainter;
 import com.pockyl.diegesis.api.client.StationView;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.Identifier;

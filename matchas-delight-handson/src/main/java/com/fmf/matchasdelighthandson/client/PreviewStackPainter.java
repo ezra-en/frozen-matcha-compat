@@ -1,4 +1,4 @@
-package com.fmf.matchasdelighthandson.mixin;
+package com.fmf.matchasdelighthandson.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.pockyl.diegesis.api.client.DiegesisClient;
@@ -10,10 +10,16 @@ import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
-final class PreviewStackPainter implements NodePainter {
+/**
+ * Paints the full cooking-pot preview ItemStack (including its item_model component)
+ * using Diegesis's normal item render path, instead of Visual.ofItem(item) which drops components.
+ *
+ * NOTE: kept OUT of the mixin package: Mixin refuses to load non-mixin classes from its package.
+ */
+public final class PreviewStackPainter implements NodePainter {
     private final ItemStack stack;
 
-    PreviewStackPainter(ItemStack stack) {
+    public PreviewStackPainter(ItemStack stack) {
         this.stack = stack;
     }
 
