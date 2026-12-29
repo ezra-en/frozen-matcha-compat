@@ -7,7 +7,7 @@ Each folder is an independent Fabric mod with its own id, version and release ta
 | Folder | Mod id | Targets | What it does |
 |---|---|---|---|
 | `companion/` | `fmf-matcha-flavoured-companion-compat` | Matcha Flavoured Companion 1.5.6 (client-only) | 1) Mixes into Companion's `MatchaDetectionRules.select` so Frozen Matcha 1.12.10 worlds select Companion's `current` 26.3 profile. 2) Overlays 1.12.10 assets missing from Companion's 1.12.7-era profile (new shelf-mushroom foods, lang keys, sounds, etc.). Jar: `fmf-26.3-compat-MatchaFlavouredCompanion-0.2.0+mod.jar`. |
-| `matchas-delight-handson/` | `fmf-matchas-delight-handson-compat` | Matcha's Delight 1.8.5 + Hands-On Delight 1.10.0 (+ Diegesis 1.0.0-beta.36, Farmer's Delight Refabricated 3.6.32) | Data: adds Matcha dough (`minecraft:shulker_spawn_egg`) to `#c:dough`/`#c:foods/dough` so HoD's `cut_in_strips` recognises it. Client mixin: fixes HoD's cooking-pot preview rendering component-modelled Matcha results (e.g. latke) as the vanilla base item (poisonous potato). Jar: `fmf-26.3-compat-MatchaDelights+HandsonDelights-0.3.0+mod.jar`. |
+| `matchas-delight-handson/` | `fmf-matchas-delight-handson-compat` | Matcha's Delight 1.8.5 + Hands-On Delight 1.10.0 (+ Diegesis 1.0.0-beta.36, Farmer's Delight Refabricated 3.6.32) | Data: adds Matcha dough (`minecraft:shulker_spawn_egg`) to `#c:dough`/`#c:foods/dough` so HoD's `cut_in_strips` recognises it. Client mixin: fixes HoD's cooking-pot preview rendering component-modelled Matcha results (e.g. latke) as the vanilla base item (poisonous potato). Jar: `fmf-26.3-compat-MatchaDelights+HandsonDelights-0.3.1+mod.jar`. |
 | `vanilla-refresh/` | `fmf-vanilla-refresh-compat` | Vanilla Refresh 1.4.33 | Overrides VR's 26.3 craft advancements to strip the 361 recipe references that Matcha's pack filter blocks (which caused `Unbound values in registry minecraft:recipe`), and filters out the 5 advancements left with no criteria. Runtime-tested on a 26.3 dedicated server. Jar: `fmf-26.3-compat-VanillaRefresh-0.1.0+mod.jar`. |
 
 ## Dependencies
@@ -22,6 +22,6 @@ Windows + PowerShell 7, Modrinth App metadata/libraries for MC 26.3 + Fabric 0.1
 
 ## Releases
 
-Tag format: `<folder>-v<rev>` (e.g. `companion-v0.2.0`, `matchas-delight-handson-v0.3.0`, `vanilla-refresh-v0.1.0`). Each release attaches that module's `fmf-26.3-compat-…+mod.jar`. No datapack downloads.
+Tag format: `<folder>-v<rev>` (e.g. `companion-v0.2.0`, `matchas-delight-handson-v0.3.1`, `vanilla-refresh-v0.1.0`). Each release attaches that module's `fmf-26.3-compat-…+mod.jar`. No datapack downloads.
 
 Unofficial; not affiliated with or endorsed by the original Matcha Flavoured author or the addon authors. AI-assisted code. CC-BY-NC-SA-4.0.
