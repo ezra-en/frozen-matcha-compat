@@ -1,8 +1,10 @@
-# Frozen Matcha (FMF) — compat mods
+# Frozen Matcha (FMF) - compat mods
 
-Small, separate compatibility mods (jars only, no datapacks) for **Frozen Matcha (FMF)** — the unofficial compatibility + bug-fix continuation of Matcha Flavoured for Minecraft 26.3 / 1.12.10.
+Small compatibility mods (and, when appropriate, datapacks) for **[Frozen Matcha (FMF)](https://github.com/ezra-en/frozen-matcha)** — the unofficial compatibility + bug-fix continuation of Matcha Flavoured for Minecraft 26.3 / 1.12.10.
 
-Each folder is an independent Fabric mod with its own id, version and release tags. Compat jar naming: `fmf-<mc>-compat-<Targets>-<rev>+mod.jar` (our name is shortened to `fmf`; target names are not abbreviated).
+**Supported base:** FMF is the first-party supported Matcha Flavoured version for these compats. They may happen to work with upstream Matcha Flavoured 1.12.10, but FMF is the supported/tested target (and FMF links back here as its compat-mods repo).
+
+Each folder is an independent compat with its own id/version/release tags. Code/mixin compats ship as Fabric mod jars; pure data-override compats may also be shipped as plain datapacks (loader-agnostic) when useful, especially for targets that aren't Fabric-only. Compat jar naming: `fmf-<mc>-compat-<Targets>-<rev>+mod.jar` (our name is shortened to `fmf`; target names are not abbreviated).
 
 | Folder | Mod id | Targets | What it does |
 |---|---|---|---|
@@ -33,6 +35,6 @@ Windows + PowerShell 7, Modrinth App metadata/libraries for MC 26.3 + Fabric 0.1
 
 ## Releases
 
-Tag format: `<folder>-v<rev>` (e.g. `companion-v0.2.2`, `matchas-delight-handson-v0.3.2`, `vanilla-refresh-v0.1.0`, `icys-better-horses-v0.1.0`). Each release attaches that module's `fmf-26.3-compat-…+mod.jar`. No datapack downloads.
+Tag format: `<folder>-v<rev>` (e.g. `companion-v0.2.2`, `matchas-delight-handson-v0.3.2`, `vanilla-refresh-v0.1.0`, `icys-better-horses-v0.1.0`). Each release attaches that module's built artifact(s) (usually `fmf-26.3-compat-…+mod.jar`; data-only compats may also include a plain datapack zip when published).
 
 Unofficial; not affiliated with or endorsed by the original Matcha Flavoured author or the addon authors. AI-assisted code. CC-BY-NC-SA-4.0.
