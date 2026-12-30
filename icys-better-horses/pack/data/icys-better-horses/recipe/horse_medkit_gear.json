@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "WWW",
+    "GSG",
+    "AAA"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "G": "minecraft:golden_carrot",
+    "S": "minecraft:glistering_melon_slice",
+    "A": "minecraft:golden_apple"
+  },
+  "result": {
+    "id": "icys-better-horses:horse_medkit_gear",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fmf-icys-better-horses-compat",
+  "version": "0.1.0",
+  "name": "FMF: Icy's Better Horses Compat",
+  "description": "Frozen Matcha (FMF) compatibility for Icy's Better Horses. Replaces the Horse Medkit recipe's unobtainable Potion of Regeneration (Matcha makes Raw Estus / blaze powder impossible to keep in survival) with Matcha's Baked Golden Apple (minecraft:glistering_melon_slice), baked from a Golden Apple in the Oven.",
+  "authors": [
+    "Frozen Matcha (FMF) contributors"
+  ],
+  "license": "CC-BY-NC-SA-4.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fmf.icysbetterhorses.IcysBetterHorsesCompat"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "icys-better-horses": ">=2.5.1"
+  }
+}

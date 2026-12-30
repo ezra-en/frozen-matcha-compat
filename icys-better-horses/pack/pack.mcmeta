@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "min_format": [
+      121
+    ],
+    "max_format": [
+      121
+    ],
+    "description": "Frozen Matcha x Icy's Better Horses compat: Horse Medkit uses Matcha's Baked Golden Apple instead of an unobtainable Regeneration potion."
+  }
+}
